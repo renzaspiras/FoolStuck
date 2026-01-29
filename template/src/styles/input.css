@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "./global.css";
+@import "./basecoat-css/dist/basecoat.css";
+@import "../theme/default.css";
+
+@source "../index.html";
+@source "../scripack/**/*.js";

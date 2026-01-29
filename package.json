@@ -1,6 +1,6 @@
 {
   "name": "foolstuck",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "The foolest way to make a foolstuck application.",
   "keywords": [
     "foolstuck",
@@ -25,5 +25,13 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.18",
+    "basecoat-css": "^0.3.10",
+    "tailwindcss": "^4.1.18"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5"
   }
 }

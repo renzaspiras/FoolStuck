@@ -1,0 +1,7 @@
+{
+  "scripts": {
+    "dev:tailwind": "npx @tailwindcss/cli -i ./src/styles/input.css -o ./src/styles/output.css --watch",
+    "dev:go": "SERVE_ROOT=src go run main.go",
+    "dev": "npm-run-all --parallel dev:tailwind dev:go"
+  }
+}
