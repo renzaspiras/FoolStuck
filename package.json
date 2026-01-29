@@ -1,0 +1,29 @@
+{
+  "name": "foolstuck",
+  "version": "1.0.1",
+  "description": "The foolest way to make a foolstuck application.",
+  "keywords": [
+    "foolstuck",
+    "lazy",
+    "fullstack",
+    "all in one"
+  ],
+  "homepage": "https://github.com/renzaspiras/FoolStuck#readme",
+  "bugs": {
+    "url": "https://github.com/renzaspiras/FoolStuck/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/renzaspiras/FoolStuck.git"
+  },
+  "bin": {
+    "init": "index.js"
+  },
+  "license": "ISC",
+  "author": "ReCruAs",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
