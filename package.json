@@ -1,6 +1,6 @@
 {
   "name": "foolstuck",
-  "version": "1.0.1",
+  "version": "1.0.4",
   "description": "The foolest way to make a foolstuck application.",
   "keywords": [
     "foolstuck",
@@ -17,7 +17,7 @@
     "url": "git+https://github.com/renzaspiras/FoolStuck.git"
   },
   "bin": {
-    "init": "index.js"
+    "fool": "index.js"
   },
   "license": "ISC",
   "author": "ReCruAs",
